@@ -229,7 +229,7 @@
       p.text-center.mb-0 Examine cómo cambia la comunicación cuando se modifica el propósito de una misma consulta.
 
     .row.justify-content-center.align-items-center.mb-5
-      .col-12.col-lg-8
+      .col-12.col-lg-8(data-aos="fade-up")
         TabsC.color-acento-contenido
           .tarjeta.color-secundario-vc.py-4.px-5.px-md-4.rounded-0(titulo="Explicar")
             .row.justify-content-center.align-items-center.mb-0
