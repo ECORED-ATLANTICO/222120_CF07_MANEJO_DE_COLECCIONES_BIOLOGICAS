@@ -1,1 +1,1 @@
-module.exports = 'Titulo del componente formativo'
+module.exports = 'Consideraciones básicas para comunicación de la ciencia'

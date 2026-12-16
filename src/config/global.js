@@ -1,19 +1,11 @@
 export default {
   global: {
-    Name: 'Nombre del recurso educativo',
-    Description: 'Descripción del RED',
-    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
+    Name: 'Consideraciones básicas para comunicación de la ciencia',
+    Description:
+      'Este componente desarrolla fundamentos de comunicación y criterios para explicar la ciencia asociada a las colecciones biológicas. Aborda canales, habilidades comunicativas, comunidades, segmentación de públicos, grupos focales y enfoque diferencial. Incluye una ficha para relacionar las características del entorno y del público con los objetivos de comunicación, documentar fuentes y reportar hallazgos y requerimientos.',
+    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
-    imagenesDecorativasBanner: [
-      {
-        clases: ['banner-principal-decorativo-1', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.svg',
-      },
-      {
-        clases: ['banner-principal-decorativo-2', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-2.svg',
-      },
-    ],
+    imagenesDecorativasBanner: [],
   },
   menuPrincipal: {
     menu: [
@@ -31,13 +23,23 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Tema 1',
+        titulo: 'Comunicación',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo: 'Subtema 1',
+            titulo: 'Fundamentos',
             hash: 't_1_1',
+          },
+          {
+            numero: '1.2',
+            titulo: 'Canales de comunicación',
+            hash: 't_1_2',
+          },
+          {
+            numero: '1.3',
+            titulo: 'Habilidades comunicativas verbales y no verbales',
+            hash: 't_1_3',
           },
         ],
       },
@@ -45,26 +47,54 @@ export default {
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Tema 2',
+        titulo: 'Comunicación de la ciencia',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '2.1',
+            titulo: 'Fundamentos',
+            hash: 't_2_1',
+          },
+          {
+            numero: '2.2',
+            titulo: 'Tipos',
+            hash: 't_2_2',
+          },
+        ],
       },
+
       {
         nombreRuta: 'tema3',
         numero: '3',
-        titulo: 'Tema 3',
+        titulo: 'Comunidades',
         desarrolloContenidos: true,
-      },
-      {
-        nombreRuta: 'tema4',
-        numero: '4',
-        titulo: 'Tema 4',
-        desarrolloContenidos: true,
-      },
-      {
-        nombreRuta: 'tema5',
-        numero: '5',
-        titulo: 'Tema 5',
-        desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '3.1',
+            titulo: 'Tipos',
+            hash: 't_3_1',
+          },
+          {
+            numero: '3.2',
+            titulo: 'Segmentación de públicos',
+            hash: 't_3_2',
+          },
+          {
+            numero: '3.3',
+            titulo: 'Técnicas de segmentación',
+            hash: 't_3_3',
+          },
+          {
+            numero: '3.4',
+            titulo: 'Grupos focales',
+            hash: 't_3_4',
+          },
+          {
+            numero: '3.5',
+            titulo: 'Enfoque diferencial',
+            hash: 't_3_5',
+          },
+        ],
       },
     ],
     subMenu: [
