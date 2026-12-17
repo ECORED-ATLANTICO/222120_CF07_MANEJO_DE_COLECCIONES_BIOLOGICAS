@@ -325,7 +325,11 @@
     &.texto-largo
       transform: translateY(-89px)
       padding: 1.5rem 2rem
-
+      @media (max-width: 425px)
+        transform: translateY(-20px)
+      @media (max-width: 768px)
+        transform: translateY(-10px)
+    
     &.texto-corto
       transform: translateY(-55px)
 

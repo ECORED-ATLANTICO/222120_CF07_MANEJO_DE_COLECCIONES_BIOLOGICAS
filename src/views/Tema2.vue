@@ -167,8 +167,11 @@
       .h2(data-aos="fade-right") 2.2 Tipos
     .mb-0
 
-    .tarjeta.color-adicional-3.py-4.px-4.mb-5(data-aos="zoom-in-right")
-      p.mb-0 Los tipos de comunicación de la ciencia pueden distinguirse según su propósito, sus interlocutores y las posibilidades de intercambio. Las denominaciones varían entre instituciones y enfoques. Para orientar el aprendizaje se presentan categorías de uso frecuente que pueden coexistir en una misma iniciativa. Deben entenderse como una clasificación pedagógica, no como una norma que obligue a ubicar cada actividad en una sola categoría.
+     .bloque-texto-t.justify-content-center.align-items-center.mb-0(data-aos="zoom-in-right")
+      .bloque-texto-t__img.mb-0
+        img(src="@/assets/curso/tema2/img_10-1.png")
+      .bloque-texto-t__texto.texto-largo.color-primario-vc.col-12.col-lg-10.mb-0
+        p.mb-0 Los tipos de comunicación de la ciencia pueden distinguirse según su propósito, sus interlocutores y las posibilidades de intercambio. Las denominaciones varían entre instituciones y enfoques. Para orientar el aprendizaje se presentan categorías de uso frecuente que pueden coexistir en una misma iniciativa. Deben entenderse como una clasificación pedagógica, no como una norma que obligue a ubicar cada actividad en una sola categoría.
 
     .row.justify-content-center.align-items-center.mb-5
       .col-12.col-lg-8.order-1.order-lg-2.mb-5.mb-lg-0

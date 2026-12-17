@@ -170,6 +170,7 @@ figcaption, table caption
     color: $color-sistema-texto !important
     align-items: stretch !important
     justify-content: center !important
+
     .col-lg-4.col-xl-3
       flex: 0 0 40% !important
       max-width: 40% !important
@@ -183,6 +184,22 @@ figcaption, table caption
       @media (max-width: 991px)
         flex: 0 0 100% !important
         max-width: 100% !important
+
+      // Ajuste del texto dentro de cada tab (hasta 2 líneas visibles completas)
+      .tabs-a__tab,
+      button,
+      a,
+      span
+        white-space: normal !important
+        word-break: break-word
+        overflow-wrap: break-word
+        line-height: 1.25
+        min-height: calc(1.25em * 2 + 1rem) // Espacio cómodo para 2 líneas
+        display: flex
+        align-items: center
+        // Si quieres forzar máximo 2 líneas sin cortar con "...", quita -webkit-line-clamp
+        // y deja solo white-space: normal y line-height.
+
     .col-lg-8.col-xl-9
       flex: 0 0 60% !important
       max-width: 60% !important
